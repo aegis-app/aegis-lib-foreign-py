@@ -1,0 +1,3664 @@
+[
+  {
+    "kind": "quake",
+    "key": "551:2026/11/25 17:47:17|@21.9,121.5",
+    "telegramId": "cwa:115081",
+    "time": "2026/11/25 17:47:17",
+    "announcedTime": "2026/11/25 17:52:14",
+    "originTime": "2026/11/25 17:47:17",
+    "hypocenter": "臺東縣政府南南東方  101.9  公里 (位於臺灣東南部海域)",
+    "magnitude": 5.5,
+    "depthKm": 16.7,
+    "maxScale": 40,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 21.88,
+    "lon": 121.46,
+    "topPoint": "蘭嶼",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "臺東縣",
+        "scale": 40
+      },
+      {
+        "pref": "屏東縣",
+        "scale": 20
+      },
+      {
+        "pref": "高雄市",
+        "scale": 20
+      },
+      {
+        "pref": "花蓮縣",
+        "scale": 10
+      },
+      {
+        "pref": "臺南市",
+        "scale": 10
+      },
+      {
+        "pref": "嘉義縣",
+        "scale": 10
+      },
+      {
+        "pref": "雲林縣",
+        "scale": 10
+      },
+      {
+        "pref": "嘉義市",
+        "scale": 10
+      },
+      {
+        "pref": "南投縣",
+        "scale": 10
+      },
+      {
+        "pref": "彰化縣",
+        "scale": 10
+      },
+      {
+        "pref": "臺中市",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "臺東縣",
+        "name": "臺東縣",
+        "scale": 40,
+        "isArea": true
+      },
+      {
+        "pref": "臺東縣",
+        "name": "蘭嶼",
+        "scale": 40,
+        "isArea": false,
+        "lat": 22.037,
+        "lon": 121.558
+      },
+      {
+        "pref": "臺東縣",
+        "name": "大武",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.356,
+        "lon": 120.904
+      },
+      {
+        "pref": "臺東縣",
+        "name": "綠島",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.673,
+        "lon": 121.469
+      },
+      {
+        "pref": "臺東縣",
+        "name": "太麻里",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.596,
+        "lon": 120.962
+      },
+      {
+        "pref": "臺東縣",
+        "name": "臺東市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.753,
+        "lon": 121.155
+      },
+      {
+        "pref": "臺東縣",
+        "name": "卑南",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.817,
+        "lon": 121.08
+      },
+      {
+        "pref": "臺東縣",
+        "name": "鹿野",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.906,
+        "lon": 121.131
+      },
+      {
+        "pref": "臺東縣",
+        "name": "東河",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.973,
+        "lon": 121.304
+      },
+      {
+        "pref": "臺東縣",
+        "name": "成功",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.098,
+        "lon": 121.373
+      },
+      {
+        "pref": "臺東縣",
+        "name": "池上",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.095,
+        "lon": 121.219
+      },
+      {
+        "pref": "臺東縣",
+        "name": "長濱",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.316,
+        "lon": 121.451
+      },
+      {
+        "pref": "臺東縣",
+        "name": "海端",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.149,
+        "lon": 121.206
+      },
+      {
+        "pref": "屏東縣",
+        "name": "屏東縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "屏東縣",
+        "name": "鵝鑾鼻",
+        "scale": 20,
+        "isArea": false,
+        "lat": 21.901,
+        "lon": 120.855
+      },
+      {
+        "pref": "屏東縣",
+        "name": "滿州",
+        "scale": 20,
+        "isArea": false,
+        "lat": 22.021,
+        "lon": 120.837
+      },
+      {
+        "pref": "屏東縣",
+        "name": "恆春",
+        "scale": 20,
+        "isArea": false,
+        "lat": 22.004,
+        "lon": 120.746
+      },
+      {
+        "pref": "屏東縣",
+        "name": "墾丁",
+        "scale": 10,
+        "isArea": false,
+        "lat": 21.94,
+        "lon": 120.814
+      },
+      {
+        "pref": "屏東縣",
+        "name": "獅子",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.216,
+        "lon": 120.799
+      },
+      {
+        "pref": "屏東縣",
+        "name": "春日",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.37,
+        "lon": 120.628
+      },
+      {
+        "pref": "屏東縣",
+        "name": "新埤",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.484,
+        "lon": 120.568
+      },
+      {
+        "pref": "屏東縣",
+        "name": "東港",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.462,
+        "lon": 120.461
+      },
+      {
+        "pref": "屏東縣",
+        "name": "屏東市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.677,
+        "lon": 120.496
+      },
+      {
+        "pref": "屏東縣",
+        "name": "九如",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.723,
+        "lon": 120.499
+      },
+      {
+        "pref": "屏東縣",
+        "name": "三地門",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.744,
+        "lon": 120.64
+      },
+      {
+        "pref": "高雄市",
+        "name": "高雄市",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "高雄市",
+        "name": "旗山",
+        "scale": 20,
+        "isArea": false,
+        "lat": 22.886,
+        "lon": 120.494
+      },
+      {
+        "pref": "高雄市",
+        "name": "大寮",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.59,
+        "lon": 120.416
+      },
+      {
+        "pref": "高雄市",
+        "name": "六龜",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.993,
+        "lon": 120.646
+      },
+      {
+        "pref": "高雄市",
+        "name": "高雄市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.623,
+        "lon": 120.313
+      },
+      {
+        "pref": "高雄市",
+        "name": "楠梓",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.731,
+        "lon": 120.312
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "富里",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.199,
+        "lon": 121.294
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "光復",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.669,
+        "lon": 121.428
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "東富",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.685,
+        "lon": 121.483
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "鹽寮",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.904,
+        "lon": 121.602
+      },
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "臺南市",
+        "name": "新化",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.021,
+        "lon": 120.348
+      },
+      {
+        "pref": "臺南市",
+        "name": "善化",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.136,
+        "lon": 120.288
+      },
+      {
+        "pref": "臺南市",
+        "name": "佳里",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.174,
+        "lon": 120.202
+      },
+      {
+        "pref": "臺南市",
+        "name": "白河",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.353,
+        "lon": 120.414
+      },
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.993,
+        "lon": 120.205
+      },
+      {
+        "pref": "臺南市",
+        "name": "永康",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.038,
+        "lon": 120.237
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "嘉義縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "大埔",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.244,
+        "lon": 120.622
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "阿里山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.508,
+        "lon": 120.813
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "番路",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.439,
+        "lon": 120.605
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "太保市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.457,
+        "lon": 120.294
+      },
+      {
+        "pref": "雲林縣",
+        "name": "雲林縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "雲林縣",
+        "name": "草嶺",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.597,
+        "lon": 120.677
+      },
+      {
+        "pref": "雲林縣",
+        "name": "斗六市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.715,
+        "lon": 120.539
+      },
+      {
+        "pref": "雲林縣",
+        "name": "土庫",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.688,
+        "lon": 120.389
+      },
+      {
+        "pref": "雲林縣",
+        "name": "四湖",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.636,
+        "lon": 120.23
+      },
+      {
+        "pref": "嘉義市",
+        "name": "嘉義市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "嘉義市",
+        "name": "嘉義市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.496,
+        "lon": 120.433
+      },
+      {
+        "pref": "南投縣",
+        "name": "南投縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "南投縣",
+        "name": "日月潭",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.881,
+        "lon": 120.908
+      },
+      {
+        "pref": "南投縣",
+        "name": "玉山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.487,
+        "lon": 120.959
+      },
+      {
+        "pref": "彰化縣",
+        "name": "彰化縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "彰化縣",
+        "name": "員林",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.961,
+        "lon": 120.58
+      },
+      {
+        "pref": "臺中市",
+        "name": "臺中市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "臺中市",
+        "name": "烏石坑",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.278,
+        "lon": 120.946
+      },
+      {
+        "pref": "臺東縣",
+        "name": "臺東縣",
+        "scale": 40,
+        "isArea": true
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/11/16 08:47:07|@23.0,120.1",
+    "telegramId": "cwa:115080",
+    "time": "2026/11/16 08:47:07",
+    "announcedTime": "2026/11/16 08:50:02",
+    "originTime": "2026/11/16 08:47:07",
+    "hypocenter": "臺南市政府西北西方  5.9  公里 (位於臺南市安南區)",
+    "magnitude": 4,
+    "depthKm": 14,
+    "maxScale": 30,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 23.02,
+    "lon": 120.14,
+    "topPoint": "臺南市",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "臺南市",
+        "scale": 30
+      },
+      {
+        "pref": "高雄市",
+        "scale": 20
+      },
+      {
+        "pref": "嘉義縣",
+        "scale": 10
+      },
+      {
+        "pref": "屏東縣",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 30,
+        "isArea": false,
+        "lat": 22.993,
+        "lon": 120.205
+      },
+      {
+        "pref": "臺南市",
+        "name": "永康",
+        "scale": 30,
+        "isArea": false,
+        "lat": 23.038,
+        "lon": 120.237
+      },
+      {
+        "pref": "臺南市",
+        "name": "新化",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.021,
+        "lon": 120.348
+      },
+      {
+        "pref": "臺南市",
+        "name": "佳里",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.174,
+        "lon": 120.202
+      },
+      {
+        "pref": "臺南市",
+        "name": "善化",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.136,
+        "lon": 120.288
+      },
+      {
+        "pref": "臺南市",
+        "name": "白河",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.353,
+        "lon": 120.414
+      },
+      {
+        "pref": "高雄市",
+        "name": "高雄市",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "高雄市",
+        "name": "路竹",
+        "scale": 20,
+        "isArea": false,
+        "lat": 22.868,
+        "lon": 120.264
+      },
+      {
+        "pref": "高雄市",
+        "name": "楠梓",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.731,
+        "lon": 120.312
+      },
+      {
+        "pref": "高雄市",
+        "name": "壽山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.642,
+        "lon": 120.262
+      },
+      {
+        "pref": "高雄市",
+        "name": "高雄市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.623,
+        "lon": 120.313
+      },
+      {
+        "pref": "高雄市",
+        "name": "大寮",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.59,
+        "lon": 120.416
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "嘉義縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "太保市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.457,
+        "lon": 120.294
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "番路",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.439,
+        "lon": 120.605
+      },
+      {
+        "pref": "屏東縣",
+        "name": "屏東縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "屏東縣",
+        "name": "屏東市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.677,
+        "lon": 120.496
+      },
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "高雄市",
+        "name": "高雄市",
+        "scale": 20,
+        "isArea": true
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/11/09 13:21:57|@23.6,120.7",
+    "telegramId": "cwa:115079",
+    "time": "2026/11/09 13:21:57",
+    "announcedTime": "2026/11/09 13:25:08",
+    "originTime": "2026/11/09 13:21:57",
+    "hypocenter": "雲林縣政府東南東方  23.2  公里 (位於雲林縣古坑鄉)",
+    "magnitude": 4.2,
+    "depthKm": 11,
+    "maxScale": 40,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 23.59,
+    "lon": 120.72,
+    "topPoint": "番路",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "嘉義縣",
+        "scale": 40
+      },
+      {
+        "pref": "雲林縣",
+        "scale": 30
+      },
+      {
+        "pref": "嘉義市",
+        "scale": 30
+      },
+      {
+        "pref": "南投縣",
+        "scale": 20
+      },
+      {
+        "pref": "臺南市",
+        "scale": 20
+      },
+      {
+        "pref": "彰化縣",
+        "scale": 20
+      },
+      {
+        "pref": "高雄市",
+        "scale": 10
+      },
+      {
+        "pref": "臺中市",
+        "scale": 10
+      },
+      {
+        "pref": "花蓮縣",
+        "scale": 10
+      },
+      {
+        "pref": "澎湖縣",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "嘉義縣",
+        "name": "嘉義縣",
+        "scale": 40,
+        "isArea": true
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "番路",
+        "scale": 40,
+        "isArea": false,
+        "lat": 23.439,
+        "lon": 120.605
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "阿里山",
+        "scale": 30,
+        "isArea": false,
+        "lat": 23.508,
+        "lon": 120.813
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "民雄",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.532,
+        "lon": 120.474
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "太保市",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.457,
+        "lon": 120.294
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "義竹",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.347,
+        "lon": 120.223
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "大埔",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.244,
+        "lon": 120.622
+      },
+      {
+        "pref": "雲林縣",
+        "name": "雲林縣",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "雲林縣",
+        "name": "草嶺",
+        "scale": 30,
+        "isArea": false,
+        "lat": 23.597,
+        "lon": 120.677
+      },
+      {
+        "pref": "雲林縣",
+        "name": "斗六市",
+        "scale": 30,
+        "isArea": false,
+        "lat": 23.715,
+        "lon": 120.539
+      },
+      {
+        "pref": "雲林縣",
+        "name": "西螺",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.789,
+        "lon": 120.486
+      },
+      {
+        "pref": "雲林縣",
+        "name": "四湖",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.636,
+        "lon": 120.23
+      },
+      {
+        "pref": "雲林縣",
+        "name": "古坑",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.634,
+        "lon": 120.552
+      },
+      {
+        "pref": "雲林縣",
+        "name": "水林",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.523,
+        "lon": 120.228
+      },
+      {
+        "pref": "雲林縣",
+        "name": "土庫",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.688,
+        "lon": 120.389
+      },
+      {
+        "pref": "雲林縣",
+        "name": "麥寮",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.804,
+        "lon": 120.223
+      },
+      {
+        "pref": "嘉義市",
+        "name": "嘉義市",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "嘉義市",
+        "name": "嘉義市",
+        "scale": 30,
+        "isArea": false,
+        "lat": 23.496,
+        "lon": 120.433
+      },
+      {
+        "pref": "南投縣",
+        "name": "南投縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "南投縣",
+        "name": "信義鄉",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.696,
+        "lon": 120.853
+      },
+      {
+        "pref": "南投縣",
+        "name": "竹山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.822,
+        "lon": 120.728
+      },
+      {
+        "pref": "南投縣",
+        "name": "玉山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.487,
+        "lon": 120.959
+      },
+      {
+        "pref": "南投縣",
+        "name": "南投市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.907,
+        "lon": 120.68
+      },
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "臺南市",
+        "name": "白河",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.353,
+        "lon": 120.414
+      },
+      {
+        "pref": "臺南市",
+        "name": "曾文",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.22,
+        "lon": 120.497
+      },
+      {
+        "pref": "臺南市",
+        "name": "楠西",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.185,
+        "lon": 120.529
+      },
+      {
+        "pref": "臺南市",
+        "name": "善化",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.136,
+        "lon": 120.288
+      },
+      {
+        "pref": "臺南市",
+        "name": "佳里",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.174,
+        "lon": 120.202
+      },
+      {
+        "pref": "臺南市",
+        "name": "新化",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.021,
+        "lon": 120.348
+      },
+      {
+        "pref": "臺南市",
+        "name": "永康",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.038,
+        "lon": 120.237
+      },
+      {
+        "pref": "彰化縣",
+        "name": "彰化縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "彰化縣",
+        "name": "二林",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.903,
+        "lon": 120.378
+      },
+      {
+        "pref": "彰化縣",
+        "name": "大城",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.862,
+        "lon": 120.289
+      },
+      {
+        "pref": "彰化縣",
+        "name": "彰化市",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.079,
+        "lon": 120.558
+      },
+      {
+        "pref": "彰化縣",
+        "name": "員林",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.961,
+        "lon": 120.58
+      },
+      {
+        "pref": "彰化縣",
+        "name": "鹿港",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.055,
+        "lon": 120.43
+      },
+      {
+        "pref": "高雄市",
+        "name": "高雄市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "高雄市",
+        "name": "桃源",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.179,
+        "lon": 120.781
+      },
+      {
+        "pref": "高雄市",
+        "name": "路竹",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.868,
+        "lon": 120.264
+      },
+      {
+        "pref": "高雄市",
+        "name": "旗山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.886,
+        "lon": 120.494
+      },
+      {
+        "pref": "臺中市",
+        "name": "臺中市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "臺中市",
+        "name": "霧峰",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.042,
+        "lon": 120.7
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "石梯坪",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.483,
+        "lon": 121.512
+      },
+      {
+        "pref": "澎湖縣",
+        "name": "澎湖縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "澎湖縣",
+        "name": "馬公市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.565,
+        "lon": 119.563
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "嘉義縣",
+        "scale": 40,
+        "isArea": true
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/11/06 13:01:13|@24.0,121.6",
+    "telegramId": "cwa:115078",
+    "time": "2026/11/06 13:01:13",
+    "announcedTime": "2026/11/06 13:05:19",
+    "originTime": "2026/11/06 13:01:13",
+    "hypocenter": "花蓮縣政府北北東方  2.4  公里 (位於花蓮縣花蓮市)",
+    "magnitude": 4,
+    "depthKm": 23,
+    "maxScale": 30,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 24.01,
+    "lon": 121.63,
+    "topPoint": "鹽寮",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "花蓮縣",
+        "scale": 30
+      },
+      {
+        "pref": "南投縣",
+        "scale": 20
+      },
+      {
+        "pref": "臺中市",
+        "scale": 10
+      },
+      {
+        "pref": "宜蘭縣",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "鹽寮",
+        "scale": 30,
+        "isArea": false,
+        "lat": 23.904,
+        "lon": 121.602
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "銅門",
+        "scale": 30,
+        "isArea": false,
+        "lat": 23.966,
+        "lon": 121.493
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "西寶",
+        "scale": 30,
+        "isArea": false,
+        "lat": 24.207,
+        "lon": 121.482
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮市",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.975,
+        "lon": 121.614
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "太魯閣",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.159,
+        "lon": 121.623
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "水璉",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.788,
+        "lon": 121.563
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "秀林",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.081,
+        "lon": 121.605
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "西林",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.812,
+        "lon": 121.442
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "和平",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.309,
+        "lon": 121.749
+      },
+      {
+        "pref": "南投縣",
+        "name": "南投縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "南投縣",
+        "name": "合歡山",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.143,
+        "lon": 121.273
+      },
+      {
+        "pref": "南投縣",
+        "name": "奧萬大",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.955,
+        "lon": 121.176
+      },
+      {
+        "pref": "臺中市",
+        "name": "臺中市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "臺中市",
+        "name": "梨山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.248,
+        "lon": 121.244
+      },
+      {
+        "pref": "臺中市",
+        "name": "德基",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.25,
+        "lon": 121.162
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "宜蘭縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "南澳",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.426,
+        "lon": 121.749
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "南山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.437,
+        "lon": 121.381
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "南投縣",
+        "name": "南投縣",
+        "scale": 20,
+        "isArea": true
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/11/06 09:37:41|@22.7,121.0",
+    "telegramId": "cwa:115077",
+    "time": "2026/11/06 09:37:41",
+    "announcedTime": "2026/11/06 09:41:04",
+    "originTime": "2026/11/06 09:37:41",
+    "hypocenter": "臺東縣政府西南方  12.9  公里 (位於臺東縣太麻里鄉)",
+    "magnitude": 4.4,
+    "depthKm": 7.9,
+    "maxScale": 30,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 22.69,
+    "lon": 121.05,
+    "topPoint": "太麻里",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "臺東縣",
+        "scale": 30
+      },
+      {
+        "pref": "屏東縣",
+        "scale": 20
+      },
+      {
+        "pref": "高雄市",
+        "scale": 10
+      },
+      {
+        "pref": "花蓮縣",
+        "scale": 10
+      },
+      {
+        "pref": "臺南市",
+        "scale": 10
+      },
+      {
+        "pref": "嘉義縣",
+        "scale": 10
+      },
+      {
+        "pref": "雲林縣",
+        "scale": 10
+      },
+      {
+        "pref": "嘉義市",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "臺東縣",
+        "name": "臺東縣",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "臺東縣",
+        "name": "太麻里",
+        "scale": 30,
+        "isArea": false,
+        "lat": 22.596,
+        "lon": 120.962
+      },
+      {
+        "pref": "臺東縣",
+        "name": "卑南",
+        "scale": 30,
+        "isArea": false,
+        "lat": 22.817,
+        "lon": 121.08
+      },
+      {
+        "pref": "臺東縣",
+        "name": "鹿野",
+        "scale": 30,
+        "isArea": false,
+        "lat": 22.906,
+        "lon": 121.131
+      },
+      {
+        "pref": "臺東縣",
+        "name": "臺東市",
+        "scale": 20,
+        "isArea": false,
+        "lat": 22.753,
+        "lon": 121.155
+      },
+      {
+        "pref": "臺東縣",
+        "name": "東河",
+        "scale": 20,
+        "isArea": false,
+        "lat": 22.973,
+        "lon": 121.304
+      },
+      {
+        "pref": "臺東縣",
+        "name": "池上",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.095,
+        "lon": 121.219
+      },
+      {
+        "pref": "臺東縣",
+        "name": "綠島",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.673,
+        "lon": 121.469
+      },
+      {
+        "pref": "臺東縣",
+        "name": "海端",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.149,
+        "lon": 121.206
+      },
+      {
+        "pref": "臺東縣",
+        "name": "利稻",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.187,
+        "lon": 121.025
+      },
+      {
+        "pref": "臺東縣",
+        "name": "成功",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.098,
+        "lon": 121.373
+      },
+      {
+        "pref": "屏東縣",
+        "name": "屏東縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "屏東縣",
+        "name": "三地門",
+        "scale": 20,
+        "isArea": false,
+        "lat": 22.744,
+        "lon": 120.64
+      },
+      {
+        "pref": "屏東縣",
+        "name": "新埤",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.484,
+        "lon": 120.568
+      },
+      {
+        "pref": "高雄市",
+        "name": "高雄市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "高雄市",
+        "name": "旗山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.886,
+        "lon": 120.494
+      },
+      {
+        "pref": "高雄市",
+        "name": "桃源",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.179,
+        "lon": 120.781
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "富里",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.199,
+        "lon": 121.294
+      },
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "臺南市",
+        "name": "新化",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.021,
+        "lon": 120.348
+      },
+      {
+        "pref": "臺南市",
+        "name": "佳里",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.174,
+        "lon": 120.202
+      },
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.993,
+        "lon": 120.205
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "嘉義縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "番路",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.439,
+        "lon": 120.605
+      },
+      {
+        "pref": "雲林縣",
+        "name": "雲林縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "雲林縣",
+        "name": "草嶺",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.597,
+        "lon": 120.677
+      },
+      {
+        "pref": "嘉義市",
+        "name": "嘉義市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "嘉義市",
+        "name": "嘉義市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.496,
+        "lon": 120.433
+      },
+      {
+        "pref": "臺東縣",
+        "name": "臺東縣",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "屏東縣",
+        "name": "屏東縣",
+        "scale": 20,
+        "isArea": true
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/11/04 00:22:05|@24.4,121.8",
+    "telegramId": "cwa:115076",
+    "time": "2026/11/04 00:22:05",
+    "announcedTime": "2026/11/04 00:25:30",
+    "originTime": "2026/11/04 00:22:05",
+    "hypocenter": "宜蘭縣政府南南東方  33.5  公里 (位於宜蘭縣近海)",
+    "magnitude": 4.5,
+    "depthKm": 15.2,
+    "maxScale": 40,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 24.44,
+    "lon": 121.84,
+    "topPoint": "南澳",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "宜蘭縣",
+        "scale": 40
+      },
+      {
+        "pref": "花蓮縣",
+        "scale": 30
+      },
+      {
+        "pref": "南投縣",
+        "scale": 20
+      },
+      {
+        "pref": "新北市",
+        "scale": 20
+      },
+      {
+        "pref": "桃園市",
+        "scale": 10
+      },
+      {
+        "pref": "臺中市",
+        "scale": 10
+      },
+      {
+        "pref": "臺北市",
+        "scale": 10
+      },
+      {
+        "pref": "新竹縣",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "宜蘭縣",
+        "name": "宜蘭縣",
+        "scale": 40,
+        "isArea": true
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "南澳",
+        "scale": 40,
+        "isArea": false,
+        "lat": 24.426,
+        "lon": 121.749
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "蘇澳",
+        "scale": 40,
+        "isArea": false,
+        "lat": 24.608,
+        "lon": 121.86
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "冬山",
+        "scale": 30,
+        "isArea": false,
+        "lat": 24.634,
+        "lon": 121.717
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "牛鬥",
+        "scale": 30,
+        "isArea": false,
+        "lat": 24.638,
+        "lon": 121.574
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "內城",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.718,
+        "lon": 121.683
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "宜蘭市",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.764,
+        "lon": 121.757
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "大同",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.603,
+        "lon": 121.513
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "頭城",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.854,
+        "lon": 121.83
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "南山",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.437,
+        "lon": 121.381
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "和平",
+        "scale": 30,
+        "isArea": false,
+        "lat": 24.309,
+        "lon": 121.749
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "太魯閣",
+        "scale": 30,
+        "isArea": false,
+        "lat": 24.159,
+        "lon": 121.623
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "西寶",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.207,
+        "lon": 121.482
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "秀林",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.081,
+        "lon": 121.605
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.975,
+        "lon": 121.614
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "銅門",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.966,
+        "lon": 121.493
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "鹽寮",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.904,
+        "lon": 121.602
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "水璉",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.788,
+        "lon": 121.563
+      },
+      {
+        "pref": "南投縣",
+        "name": "南投縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "南投縣",
+        "name": "合歡山",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.143,
+        "lon": 121.273
+      },
+      {
+        "pref": "南投縣",
+        "name": "奧萬大",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.955,
+        "lon": 121.176
+      },
+      {
+        "pref": "新北市",
+        "name": "新北市",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "新北市",
+        "name": "五分山",
+        "scale": 20,
+        "isArea": false,
+        "lat": 25.072,
+        "lon": 121.782
+      },
+      {
+        "pref": "新北市",
+        "name": "汐止",
+        "scale": 20,
+        "isArea": false,
+        "lat": 25.077,
+        "lon": 121.64
+      },
+      {
+        "pref": "新北市",
+        "name": "烏來",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.864,
+        "lon": 121.553
+      },
+      {
+        "pref": "新北市",
+        "name": "雙溪",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.972,
+        "lon": 121.826
+      },
+      {
+        "pref": "新北市",
+        "name": "新店",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.96,
+        "lon": 121.525
+      },
+      {
+        "pref": "新北市",
+        "name": "新北市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 25.019,
+        "lon": 121.475
+      },
+      {
+        "pref": "新北市",
+        "name": "萬里",
+        "scale": 10,
+        "isArea": false,
+        "lat": 25.202,
+        "lon": 121.661
+      },
+      {
+        "pref": "新北市",
+        "name": "淡水",
+        "scale": 10,
+        "isArea": false,
+        "lat": 25.164,
+        "lon": 121.449
+      },
+      {
+        "pref": "桃園市",
+        "name": "桃園市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "桃園市",
+        "name": "三光",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.674,
+        "lon": 121.367
+      },
+      {
+        "pref": "桃園市",
+        "name": "桃園市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 25,
+        "lon": 121.298
+      },
+      {
+        "pref": "桃園市",
+        "name": "新屋",
+        "scale": 10,
+        "isArea": false,
+        "lat": 25.007,
+        "lon": 121.048
+      },
+      {
+        "pref": "臺中市",
+        "name": "臺中市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "臺中市",
+        "name": "梨山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.248,
+        "lon": 121.244
+      },
+      {
+        "pref": "臺中市",
+        "name": "德基",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.25,
+        "lon": 121.162
+      },
+      {
+        "pref": "臺北市",
+        "name": "臺北市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "臺北市",
+        "name": "信義區",
+        "scale": 10,
+        "isArea": false,
+        "lat": 25.041,
+        "lon": 121.569
+      },
+      {
+        "pref": "新竹縣",
+        "name": "新竹縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "新竹縣",
+        "name": "關西",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.777,
+        "lon": 121.175
+      },
+      {
+        "pref": "新竹縣",
+        "name": "竹東",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.736,
+        "lon": 121.088
+      },
+      {
+        "pref": "新竹縣",
+        "name": "竹北市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.828,
+        "lon": 121.014
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "宜蘭縣",
+        "scale": 40,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 30,
+        "isArea": true
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/11/01 17:20:07|@24.9,122.1",
+    "telegramId": "cwa:115075",
+    "time": "2026/11/01 17:20:07",
+    "announcedTime": "2026/11/01 17:25:34",
+    "originTime": "2026/11/01 17:20:07",
+    "hypocenter": "宜蘭縣政府東北東方  39.4  公里 (位於臺灣東部海域)",
+    "magnitude": 5.6,
+    "depthKm": 119.5,
+    "maxScale": 30,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 24.89,
+    "lon": 122.11,
+    "topPoint": "牛鬥",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "宜蘭縣",
+        "scale": 30
+      },
+      {
+        "pref": "花蓮縣",
+        "scale": 30
+      },
+      {
+        "pref": "新北市",
+        "scale": 20
+      },
+      {
+        "pref": "臺北市",
+        "scale": 20
+      },
+      {
+        "pref": "桃園市",
+        "scale": 20
+      },
+      {
+        "pref": "新竹縣",
+        "scale": 20
+      },
+      {
+        "pref": "新竹市",
+        "scale": 20
+      },
+      {
+        "pref": "臺中市",
+        "scale": 20
+      },
+      {
+        "pref": "南投縣",
+        "scale": 20
+      },
+      {
+        "pref": "苗栗縣",
+        "scale": 20
+      },
+      {
+        "pref": "彰化縣",
+        "scale": 20
+      },
+      {
+        "pref": "雲林縣",
+        "scale": 20
+      },
+      {
+        "pref": "嘉義縣",
+        "scale": 20
+      },
+      {
+        "pref": "臺南市",
+        "scale": 20
+      },
+      {
+        "pref": "基隆市",
+        "scale": 10
+      },
+      {
+        "pref": "臺東縣",
+        "scale": 10
+      },
+      {
+        "pref": "嘉義市",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "宜蘭縣",
+        "name": "宜蘭縣",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "牛鬥",
+        "scale": 30,
+        "isArea": false,
+        "lat": 24.638,
+        "lon": 121.574
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "南澳",
+        "scale": 30,
+        "isArea": false,
+        "lat": 24.426,
+        "lon": 121.749
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "頭城",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.854,
+        "lon": 121.83
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "宜蘭市",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.764,
+        "lon": 121.757
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "蘇澳",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.608,
+        "lon": 121.86
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "內城",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.718,
+        "lon": 121.683
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "冬山",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.634,
+        "lon": 121.717
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "大同",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.603,
+        "lon": 121.513
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "南山",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.437,
+        "lon": 121.381
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "西寶",
+        "scale": 30,
+        "isArea": false,
+        "lat": 24.207,
+        "lon": 121.482
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "和平",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.309,
+        "lon": 121.749
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "太魯閣",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.159,
+        "lon": 121.623
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮市",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.975,
+        "lon": 121.614
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "東富",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.685,
+        "lon": 121.483
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "銅門",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.966,
+        "lon": 121.493
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "鹽寮",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.904,
+        "lon": 121.602
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "水璉",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.788,
+        "lon": 121.563
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "秀林",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.081,
+        "lon": 121.605
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "西林",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.812,
+        "lon": 121.442
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "光復",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.669,
+        "lon": 121.428
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "石梯坪",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.483,
+        "lon": 121.512
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "萬榮",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.494,
+        "lon": 121.345
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "富里",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.199,
+        "lon": 121.294
+      },
+      {
+        "pref": "新北市",
+        "name": "新北市",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "新北市",
+        "name": "五分山",
+        "scale": 20,
+        "isArea": false,
+        "lat": 25.072,
+        "lon": 121.782
+      },
+      {
+        "pref": "新北市",
+        "name": "汐止",
+        "scale": 20,
+        "isArea": false,
+        "lat": 25.077,
+        "lon": 121.64
+      },
+      {
+        "pref": "新北市",
+        "name": "烏來",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.864,
+        "lon": 121.553
+      },
+      {
+        "pref": "新北市",
+        "name": "新店",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.96,
+        "lon": 121.525
+      },
+      {
+        "pref": "新北市",
+        "name": "新北市",
+        "scale": 20,
+        "isArea": false,
+        "lat": 25.019,
+        "lon": 121.475
+      },
+      {
+        "pref": "新北市",
+        "name": "石門",
+        "scale": 20,
+        "isArea": false,
+        "lat": 25.288,
+        "lon": 121.589
+      },
+      {
+        "pref": "新北市",
+        "name": "淡水",
+        "scale": 20,
+        "isArea": false,
+        "lat": 25.164,
+        "lon": 121.449
+      },
+      {
+        "pref": "新北市",
+        "name": "三峽",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.939,
+        "lon": 121.374
+      },
+      {
+        "pref": "新北市",
+        "name": "三貂角",
+        "scale": 10,
+        "isArea": false,
+        "lat": 25.007,
+        "lon": 121.997
+      },
+      {
+        "pref": "新北市",
+        "name": "雙溪",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.972,
+        "lon": 121.826
+      },
+      {
+        "pref": "新北市",
+        "name": "萬里",
+        "scale": 10,
+        "isArea": false,
+        "lat": 25.202,
+        "lon": 121.661
+      },
+      {
+        "pref": "新北市",
+        "name": "五股",
+        "scale": 10,
+        "isArea": false,
+        "lat": 25.101,
+        "lon": 121.423
+      },
+      {
+        "pref": "臺北市",
+        "name": "臺北市",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "臺北市",
+        "name": "信義區",
+        "scale": 20,
+        "isArea": false,
+        "lat": 25.041,
+        "lon": 121.569
+      },
+      {
+        "pref": "臺北市",
+        "name": "木柵",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.978,
+        "lon": 121.592
+      },
+      {
+        "pref": "臺北市",
+        "name": "臺北市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 25.038,
+        "lon": 121.514
+      },
+      {
+        "pref": "桃園市",
+        "name": "桃園市",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "桃園市",
+        "name": "三光",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.674,
+        "lon": 121.367
+      },
+      {
+        "pref": "桃園市",
+        "name": "桃園市",
+        "scale": 20,
+        "isArea": false,
+        "lat": 25,
+        "lon": 121.298
+      },
+      {
+        "pref": "桃園市",
+        "name": "中壢",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.967,
+        "lon": 121.187
+      },
+      {
+        "pref": "桃園市",
+        "name": "新屋",
+        "scale": 20,
+        "isArea": false,
+        "lat": 25.007,
+        "lon": 121.048
+      },
+      {
+        "pref": "桃園市",
+        "name": "大溪",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.884,
+        "lon": 121.286
+      },
+      {
+        "pref": "新竹縣",
+        "name": "新竹縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "新竹縣",
+        "name": "關西",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.777,
+        "lon": 121.175
+      },
+      {
+        "pref": "新竹縣",
+        "name": "竹東",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.736,
+        "lon": 121.088
+      },
+      {
+        "pref": "新竹縣",
+        "name": "五峰",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.632,
+        "lon": 121.118
+      },
+      {
+        "pref": "新竹縣",
+        "name": "竹北市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.828,
+        "lon": 121.014
+      },
+      {
+        "pref": "新竹市",
+        "name": "新竹市",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "新竹市",
+        "name": "新竹市",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.779,
+        "lon": 121.018
+      },
+      {
+        "pref": "臺中市",
+        "name": "臺中市",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "臺中市",
+        "name": "梨山",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.248,
+        "lon": 121.244
+      },
+      {
+        "pref": "臺中市",
+        "name": "德基",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.25,
+        "lon": 121.162
+      },
+      {
+        "pref": "臺中市",
+        "name": "梧棲",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.257,
+        "lon": 120.523
+      },
+      {
+        "pref": "臺中市",
+        "name": "烏石坑",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.278,
+        "lon": 120.946
+      },
+      {
+        "pref": "臺中市",
+        "name": "大甲",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.348,
+        "lon": 120.64
+      },
+      {
+        "pref": "臺中市",
+        "name": "霧峰",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.042,
+        "lon": 120.7
+      },
+      {
+        "pref": "南投縣",
+        "name": "南投縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "南投縣",
+        "name": "合歡山",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.143,
+        "lon": 121.273
+      },
+      {
+        "pref": "南投縣",
+        "name": "奧萬大",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.955,
+        "lon": 121.176
+      },
+      {
+        "pref": "南投縣",
+        "name": "日月潭",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.881,
+        "lon": 120.908
+      },
+      {
+        "pref": "南投縣",
+        "name": "信義鄉",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.696,
+        "lon": 120.853
+      },
+      {
+        "pref": "南投縣",
+        "name": "玉山",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.487,
+        "lon": 120.959
+      },
+      {
+        "pref": "南投縣",
+        "name": "埔里",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.012,
+        "lon": 120.957
+      },
+      {
+        "pref": "南投縣",
+        "name": "國姓",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.057,
+        "lon": 120.912
+      },
+      {
+        "pref": "南投縣",
+        "name": "南投市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.907,
+        "lon": 120.68
+      },
+      {
+        "pref": "南投縣",
+        "name": "竹山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.822,
+        "lon": 120.728
+      },
+      {
+        "pref": "苗栗縣",
+        "name": "苗栗縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "苗栗縣",
+        "name": "後龍",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.649,
+        "lon": 120.832
+      },
+      {
+        "pref": "苗栗縣",
+        "name": "苗栗市",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.565,
+        "lon": 120.826
+      },
+      {
+        "pref": "苗栗縣",
+        "name": "南庄",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.63,
+        "lon": 121.009
+      },
+      {
+        "pref": "苗栗縣",
+        "name": "三義",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.414,
+        "lon": 120.77
+      },
+      {
+        "pref": "苗栗縣",
+        "name": "泰安",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.465,
+        "lon": 120.941
+      },
+      {
+        "pref": "苗栗縣",
+        "name": "竹南",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.684,
+        "lon": 120.87
+      },
+      {
+        "pref": "彰化縣",
+        "name": "彰化縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "彰化縣",
+        "name": "彰化市",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.079,
+        "lon": 120.558
+      },
+      {
+        "pref": "彰化縣",
+        "name": "大城",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.862,
+        "lon": 120.289
+      },
+      {
+        "pref": "彰化縣",
+        "name": "二林",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.903,
+        "lon": 120.378
+      },
+      {
+        "pref": "彰化縣",
+        "name": "員林",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.961,
+        "lon": 120.58
+      },
+      {
+        "pref": "彰化縣",
+        "name": "鹿港",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.055,
+        "lon": 120.43
+      },
+      {
+        "pref": "雲林縣",
+        "name": "雲林縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "雲林縣",
+        "name": "西螺",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.789,
+        "lon": 120.486
+      },
+      {
+        "pref": "雲林縣",
+        "name": "土庫",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.688,
+        "lon": 120.389
+      },
+      {
+        "pref": "雲林縣",
+        "name": "四湖",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.636,
+        "lon": 120.23
+      },
+      {
+        "pref": "雲林縣",
+        "name": "草嶺",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.597,
+        "lon": 120.677
+      },
+      {
+        "pref": "雲林縣",
+        "name": "斗六市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.715,
+        "lon": 120.539
+      },
+      {
+        "pref": "雲林縣",
+        "name": "古坑",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.634,
+        "lon": 120.552
+      },
+      {
+        "pref": "雲林縣",
+        "name": "水林",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.523,
+        "lon": 120.228
+      },
+      {
+        "pref": "雲林縣",
+        "name": "麥寮",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.804,
+        "lon": 120.223
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "嘉義縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "番路",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.439,
+        "lon": 120.605
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "阿里山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.508,
+        "lon": 120.813
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "太保市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.457,
+        "lon": 120.294
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "義竹",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.347,
+        "lon": 120.223
+      },
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "臺南市",
+        "name": "佳里",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.174,
+        "lon": 120.202
+      },
+      {
+        "pref": "臺南市",
+        "name": "白河",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.353,
+        "lon": 120.414
+      },
+      {
+        "pref": "臺南市",
+        "name": "善化",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.136,
+        "lon": 120.288
+      },
+      {
+        "pref": "臺南市",
+        "name": "永康",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.038,
+        "lon": 120.237
+      },
+      {
+        "pref": "基隆市",
+        "name": "基隆市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "基隆市",
+        "name": "基隆市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 25.149,
+        "lon": 121.773
+      },
+      {
+        "pref": "基隆市",
+        "name": "彭佳嶼",
+        "scale": 10,
+        "isArea": false,
+        "lat": 25.628,
+        "lon": 122.08
+      },
+      {
+        "pref": "臺東縣",
+        "name": "臺東縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "臺東縣",
+        "name": "長濱",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.316,
+        "lon": 121.451
+      },
+      {
+        "pref": "臺東縣",
+        "name": "成功",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.098,
+        "lon": 121.373
+      },
+      {
+        "pref": "臺東縣",
+        "name": "利稻",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.187,
+        "lon": 121.025
+      },
+      {
+        "pref": "臺東縣",
+        "name": "東河",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.973,
+        "lon": 121.304
+      },
+      {
+        "pref": "臺東縣",
+        "name": "池上",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.095,
+        "lon": 121.219
+      },
+      {
+        "pref": "臺東縣",
+        "name": "蘭嶼",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.037,
+        "lon": 121.558
+      },
+      {
+        "pref": "嘉義市",
+        "name": "嘉義市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "嘉義市",
+        "name": "嘉義市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.496,
+        "lon": 120.433
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/10/30 05:37:43|@24.2,121.8",
+    "telegramId": "cwa:115074",
+    "time": "2026/10/30 05:37:43",
+    "announcedTime": "2026/10/30 05:40:25",
+    "originTime": "2026/10/30 05:37:43",
+    "hypocenter": "花蓮縣政府東北方  29.6  公里 (位於臺灣東部海域)",
+    "magnitude": 4.4,
+    "depthKm": 22.7,
+    "maxScale": 30,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 24.17,
+    "lon": 121.83,
+    "topPoint": "和平",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "花蓮縣",
+        "scale": 30
+      },
+      {
+        "pref": "宜蘭縣",
+        "scale": 30
+      },
+      {
+        "pref": "南投縣",
+        "scale": 10
+      },
+      {
+        "pref": "臺中市",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "和平",
+        "scale": 30,
+        "isArea": false,
+        "lat": 24.309,
+        "lon": 121.749
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "太魯閣",
+        "scale": 30,
+        "isArea": false,
+        "lat": 24.159,
+        "lon": 121.623
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "西寶",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.207,
+        "lon": 121.482
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "水璉",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.788,
+        "lon": 121.563
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "秀林",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.081,
+        "lon": 121.605
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.975,
+        "lon": 121.614
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "鹽寮",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.904,
+        "lon": 121.602
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "銅門",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.966,
+        "lon": 121.493
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "宜蘭縣",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "南澳",
+        "scale": 30,
+        "isArea": false,
+        "lat": 24.426,
+        "lon": 121.749
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "冬山",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.634,
+        "lon": 121.717
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "南山",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.437,
+        "lon": 121.381
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "牛鬥",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.638,
+        "lon": 121.574
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "蘇澳",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.608,
+        "lon": 121.86
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "內城",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.718,
+        "lon": 121.683
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "宜蘭市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.764,
+        "lon": 121.757
+      },
+      {
+        "pref": "南投縣",
+        "name": "南投縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "南投縣",
+        "name": "合歡山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.143,
+        "lon": 121.273
+      },
+      {
+        "pref": "臺中市",
+        "name": "臺中市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "臺中市",
+        "name": "梨山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.248,
+        "lon": 121.244
+      },
+      {
+        "pref": "臺中市",
+        "name": "德基",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.25,
+        "lon": 121.162
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/10/29 15:38:47|@23.2,120.7",
+    "telegramId": "cwa:115073",
+    "time": "2026/10/29 15:38:47",
+    "announcedTime": "2026/10/29 15:42:13",
+    "originTime": "2026/10/29 15:38:47",
+    "hypocenter": "高雄市政府東北方  76.7  公里 (位於高雄市桃源區)",
+    "magnitude": 4,
+    "depthKm": 5,
+    "maxScale": 30,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 23.19,
+    "lon": 120.74,
+    "topPoint": "桃源",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "高雄市",
+        "scale": 30
+      },
+      {
+        "pref": "嘉義縣",
+        "scale": 30
+      },
+      {
+        "pref": "嘉義市",
+        "scale": 20
+      },
+      {
+        "pref": "臺南市",
+        "scale": 10
+      },
+      {
+        "pref": "雲林縣",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "高雄市",
+        "name": "高雄市",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "高雄市",
+        "name": "桃源",
+        "scale": 30,
+        "isArea": false,
+        "lat": 23.179,
+        "lon": 120.781
+      },
+      {
+        "pref": "高雄市",
+        "name": "甲仙",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.08,
+        "lon": 120.591
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "嘉義縣",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "大埔",
+        "scale": 30,
+        "isArea": false,
+        "lat": 23.244,
+        "lon": 120.622
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "番路",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.439,
+        "lon": 120.605
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "阿里山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.508,
+        "lon": 120.813
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "太保市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.457,
+        "lon": 120.294
+      },
+      {
+        "pref": "嘉義市",
+        "name": "嘉義市",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "嘉義市",
+        "name": "嘉義市",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.496,
+        "lon": 120.433
+      },
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "臺南市",
+        "name": "楠西",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.185,
+        "lon": 120.529
+      },
+      {
+        "pref": "臺南市",
+        "name": "白河",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.353,
+        "lon": 120.414
+      },
+      {
+        "pref": "臺南市",
+        "name": "曾文",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.22,
+        "lon": 120.497
+      },
+      {
+        "pref": "雲林縣",
+        "name": "雲林縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "雲林縣",
+        "name": "草嶺",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.597,
+        "lon": 120.677
+      },
+      {
+        "pref": "雲林縣",
+        "name": "古坑",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.634,
+        "lon": 120.552
+      },
+      {
+        "pref": "雲林縣",
+        "name": "斗六市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.715,
+        "lon": 120.539
+      },
+      {
+        "pref": "雲林縣",
+        "name": "西螺",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.789,
+        "lon": 120.486
+      },
+      {
+        "pref": "雲林縣",
+        "name": "四湖",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.636,
+        "lon": 120.23
+      },
+      {
+        "pref": "嘉義市",
+        "name": "嘉義市",
+        "scale": 20,
+        "isArea": true
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/10/24 10:25:57|@23.2,120.7",
+    "telegramId": "cwa:115072",
+    "time": "2026/10/24 10:25:57",
+    "announcedTime": "2026/10/24 10:30:13",
+    "originTime": "2026/10/24 10:25:57",
+    "hypocenter": "高雄市政府東北方  75.7  公里 (位於高雄市桃源區)",
+    "magnitude": 4,
+    "depthKm": 5,
+    "maxScale": 40,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 23.18,
+    "lon": 120.74,
+    "topPoint": "桃源",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "高雄市",
+        "scale": 40
+      },
+      {
+        "pref": "嘉義縣",
+        "scale": 20
+      },
+      {
+        "pref": "臺南市",
+        "scale": 20
+      },
+      {
+        "pref": "南投縣",
+        "scale": 10
+      },
+      {
+        "pref": "雲林縣",
+        "scale": 10
+      },
+      {
+        "pref": "嘉義市",
+        "scale": 10
+      },
+      {
+        "pref": "屏東縣",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "高雄市",
+        "name": "高雄市",
+        "scale": 40,
+        "isArea": true
+      },
+      {
+        "pref": "高雄市",
+        "name": "桃源",
+        "scale": 40,
+        "isArea": false,
+        "lat": 23.179,
+        "lon": 120.781
+      },
+      {
+        "pref": "高雄市",
+        "name": "甲仙",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.08,
+        "lon": 120.591
+      },
+      {
+        "pref": "高雄市",
+        "name": "六龜",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.993,
+        "lon": 120.646
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "嘉義縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "大埔",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.244,
+        "lon": 120.622
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "番路",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.439,
+        "lon": 120.605
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "阿里山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.508,
+        "lon": 120.813
+      },
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "臺南市",
+        "name": "楠西",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.185,
+        "lon": 120.529
+      },
+      {
+        "pref": "臺南市",
+        "name": "曾文",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.22,
+        "lon": 120.497
+      },
+      {
+        "pref": "臺南市",
+        "name": "白河",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.353,
+        "lon": 120.414
+      },
+      {
+        "pref": "南投縣",
+        "name": "南投縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "南投縣",
+        "name": "玉山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.487,
+        "lon": 120.959
+      },
+      {
+        "pref": "雲林縣",
+        "name": "雲林縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "雲林縣",
+        "name": "草嶺",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.597,
+        "lon": 120.677
+      },
+      {
+        "pref": "雲林縣",
+        "name": "古坑",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.634,
+        "lon": 120.552
+      },
+      {
+        "pref": "嘉義市",
+        "name": "嘉義市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "嘉義市",
+        "name": "嘉義市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.496,
+        "lon": 120.433
+      },
+      {
+        "pref": "屏東縣",
+        "name": "屏東縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "屏東縣",
+        "name": "三地門",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.744,
+        "lon": 120.64
+      },
+      {
+        "pref": "高雄市",
+        "name": "高雄市",
+        "scale": 40,
+        "isArea": true
+      }
+    ]
+  }
+]

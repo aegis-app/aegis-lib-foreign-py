@@ -1,0 +1,1122 @@
+[
+  {
+    "kind": "quake",
+    "key": "551:2026/11/26 18:24:53|@24.3,121.7",
+    "telegramId": "cwa:115000",
+    "time": "2026/11/26 18:24:53",
+    "announcedTime": "2026/11/26 18:27:23",
+    "originTime": "2026/11/26 18:24:53",
+    "hypocenter": "花蓮縣政府北北東方  29.4  公里 (位於花蓮縣秀林鄉)",
+    "magnitude": 3.1,
+    "depthKm": 11,
+    "maxScale": 20,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 24.25,
+    "lon": 121.68,
+    "topPoint": "和平",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "花蓮縣",
+        "scale": 20
+      },
+      {
+        "pref": "宜蘭縣",
+        "scale": 20
+      }
+    ],
+    "points": [
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "和平",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.309,
+        "lon": 121.749
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "太魯閣",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.159,
+        "lon": 121.623
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "秀林",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.081,
+        "lon": 121.605
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "西寶",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.207,
+        "lon": 121.482
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "宜蘭縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "南澳",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.426,
+        "lon": 121.749
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "牛鬥",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.638,
+        "lon": 121.574
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/11/26 09:43:47|@24.4,121.9",
+    "telegramId": "cwa:115000",
+    "time": "2026/11/26 09:43:47",
+    "announcedTime": "2026/11/26 09:46:32",
+    "originTime": "2026/11/26 09:43:47",
+    "hypocenter": "宜蘭縣政府南南東方  35.1  公里 (位於宜蘭縣近海)",
+    "magnitude": 3.7,
+    "depthKm": 46.4,
+    "maxScale": 10,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 24.43,
+    "lon": 121.86,
+    "topPoint": "南澳",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "宜蘭縣",
+        "scale": 10
+      },
+      {
+        "pref": "花蓮縣",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "宜蘭縣",
+        "name": "宜蘭縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "南澳",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.426,
+        "lon": 121.749
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "蘇澳",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.608,
+        "lon": 121.86
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "牛鬥",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.638,
+        "lon": 121.574
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "和平",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.309,
+        "lon": 121.749
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "太魯閣",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.159,
+        "lon": 121.623
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "西寶",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.207,
+        "lon": 121.482
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/11/25 00:06:45|@23.0,121.3",
+    "telegramId": "cwa:115000",
+    "time": "2026/11/25 00:06:45",
+    "announcedTime": "2026/11/25 00:09:09",
+    "originTime": "2026/11/25 00:06:45",
+    "hypocenter": "臺東縣政府東北方  32.3  公里 (位於臺東縣近海)",
+    "magnitude": 3.5,
+    "depthKm": 20.1,
+    "maxScale": 20,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 23,
+    "lon": 121.32,
+    "topPoint": "東河",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "臺東縣",
+        "scale": 20
+      },
+      {
+        "pref": "花蓮縣",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "臺東縣",
+        "name": "臺東縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "臺東縣",
+        "name": "東河",
+        "scale": 20,
+        "isArea": false,
+        "lat": 22.973,
+        "lon": 121.304
+      },
+      {
+        "pref": "臺東縣",
+        "name": "成功",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.098,
+        "lon": 121.373
+      },
+      {
+        "pref": "臺東縣",
+        "name": "池上",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.095,
+        "lon": 121.219
+      },
+      {
+        "pref": "臺東縣",
+        "name": "海端",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.149,
+        "lon": 121.206
+      },
+      {
+        "pref": "臺東縣",
+        "name": "鹿野",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.906,
+        "lon": 121.131
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "富里",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.199,
+        "lon": 121.294
+      },
+      {
+        "pref": "臺東縣",
+        "name": "臺東縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 10,
+        "isArea": true
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/11/24 17:11:35|@23.0,120.1",
+    "telegramId": "cwa:115000",
+    "time": "2026/11/24 17:11:35",
+    "announcedTime": "2026/11/24 17:20:52",
+    "originTime": "2026/11/24 17:11:35",
+    "hypocenter": "臺南市政府西北西方  6.4  公里 (位於臺南市安南區)",
+    "magnitude": 3.1,
+    "depthKm": 14.7,
+    "maxScale": 10,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 23.01,
+    "lon": 120.12,
+    "topPoint": "臺南市",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "臺南市",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.993,
+        "lon": 120.205
+      },
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 10,
+        "isArea": true
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/11/24 16:01:23|@24.8,122.3",
+    "telegramId": "cwa:115000",
+    "time": "2026/11/24 16:01:23",
+    "announcedTime": "2026/11/24 16:05:13",
+    "originTime": "2026/11/24 16:01:23",
+    "hypocenter": "宜蘭縣政府東方  56.4  公里 (位於臺灣東部海域)",
+    "magnitude": 4.4,
+    "depthKm": 12.6,
+    "maxScale": 20,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 24.75,
+    "lon": 122.32,
+    "topPoint": "南澳",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "宜蘭縣",
+        "scale": 20
+      },
+      {
+        "pref": "新北市",
+        "scale": 10
+      },
+      {
+        "pref": "花蓮縣",
+        "scale": 10
+      },
+      {
+        "pref": "新竹縣",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "宜蘭縣",
+        "name": "宜蘭縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "南澳",
+        "scale": 20,
+        "isArea": false,
+        "lat": 24.426,
+        "lon": 121.749
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "蘇澳",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.608,
+        "lon": 121.86
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "宜蘭市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.764,
+        "lon": 121.757
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "內城",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.718,
+        "lon": 121.683
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "牛鬥",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.638,
+        "lon": 121.574
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "大同",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.603,
+        "lon": 121.513
+      },
+      {
+        "pref": "新北市",
+        "name": "新北市",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "新北市",
+        "name": "三貂角",
+        "scale": 10,
+        "isArea": false,
+        "lat": 25.007,
+        "lon": 121.997
+      },
+      {
+        "pref": "新北市",
+        "name": "新店",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.96,
+        "lon": 121.525
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "和平",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.309,
+        "lon": 121.749
+      },
+      {
+        "pref": "新竹縣",
+        "name": "新竹縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "新竹縣",
+        "name": "竹東",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.736,
+        "lon": 121.088
+      },
+      {
+        "pref": "宜蘭縣",
+        "name": "宜蘭縣",
+        "scale": 20,
+        "isArea": true
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/11/24 03:29:15|@23.6,120.5",
+    "telegramId": "cwa:115000",
+    "time": "2026/11/24 03:29:15",
+    "announcedTime": "2026/11/24 03:31:51",
+    "originTime": "2026/11/24 03:29:15",
+    "hypocenter": "雲林縣政府南南東方  6.9  公里 (位於雲林縣古坑鄉)",
+    "magnitude": 3.4,
+    "depthKm": 9.3,
+    "maxScale": 30,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 23.64,
+    "lon": 120.54,
+    "topPoint": "古坑",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "雲林縣",
+        "scale": 30
+      },
+      {
+        "pref": "嘉義縣",
+        "scale": 10
+      },
+      {
+        "pref": "南投縣",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "雲林縣",
+        "name": "雲林縣",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "雲林縣",
+        "name": "古坑",
+        "scale": 30,
+        "isArea": false,
+        "lat": 23.634,
+        "lon": 120.552
+      },
+      {
+        "pref": "雲林縣",
+        "name": "斗六市",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.715,
+        "lon": 120.539
+      },
+      {
+        "pref": "雲林縣",
+        "name": "草嶺",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.597,
+        "lon": 120.677
+      },
+      {
+        "pref": "雲林縣",
+        "name": "土庫",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.688,
+        "lon": 120.389
+      },
+      {
+        "pref": "雲林縣",
+        "name": "西螺",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.789,
+        "lon": 120.486
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "嘉義縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "民雄",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.532,
+        "lon": 120.474
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "番路",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.439,
+        "lon": 120.605
+      },
+      {
+        "pref": "南投縣",
+        "name": "南投縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "南投縣",
+        "name": "信義鄉",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.696,
+        "lon": 120.853
+      },
+      {
+        "pref": "雲林縣",
+        "name": "雲林縣",
+        "scale": 30,
+        "isArea": true
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/11/18 11:27:52|@23.3,120.4",
+    "telegramId": "cwa:115000",
+    "time": "2026/11/18 11:27:52",
+    "announcedTime": "2026/11/18 11:30:34",
+    "originTime": "2026/11/18 11:27:52",
+    "hypocenter": "臺南市政府東北方  38.2  公里 (位於臺南市東山區)",
+    "magnitude": 3.5,
+    "depthKm": 12.6,
+    "maxScale": 20,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 23.28,
+    "lon": 120.38,
+    "topPoint": "白河",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "臺南市",
+        "scale": 20
+      },
+      {
+        "pref": "嘉義縣",
+        "scale": 20
+      },
+      {
+        "pref": "雲林縣",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "臺南市",
+        "name": "白河",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.353,
+        "lon": 120.414
+      },
+      {
+        "pref": "臺南市",
+        "name": "佳里",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.174,
+        "lon": 120.202
+      },
+      {
+        "pref": "臺南市",
+        "name": "曾文",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.22,
+        "lon": 120.497
+      },
+      {
+        "pref": "臺南市",
+        "name": "楠西",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.185,
+        "lon": 120.529
+      },
+      {
+        "pref": "臺南市",
+        "name": "善化",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.136,
+        "lon": 120.288
+      },
+      {
+        "pref": "臺南市",
+        "name": "新化",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.021,
+        "lon": 120.348
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "嘉義縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "義竹",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.347,
+        "lon": 120.223
+      },
+      {
+        "pref": "嘉義縣",
+        "name": "太保市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.457,
+        "lon": 120.294
+      },
+      {
+        "pref": "雲林縣",
+        "name": "雲林縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "雲林縣",
+        "name": "水林",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.523,
+        "lon": 120.228
+      },
+      {
+        "pref": "雲林縣",
+        "name": "雲林縣",
+        "scale": 10,
+        "isArea": true
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/11/17 23:28:50|@23.4,121.5",
+    "telegramId": "cwa:115000",
+    "time": "2026/11/17 23:28:50",
+    "announcedTime": "2026/11/17 23:31:21",
+    "originTime": "2026/11/17 23:28:50",
+    "hypocenter": "臺東縣政府北北東方  81.7  公里 (位於臺東縣近海)",
+    "magnitude": 3.8,
+    "depthKm": 34,
+    "maxScale": 20,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 23.41,
+    "lon": 121.51,
+    "topPoint": "石梯坪",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "花蓮縣",
+        "scale": 20
+      },
+      {
+        "pref": "臺東縣",
+        "scale": 20
+      }
+    ],
+    "points": [
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "石梯坪",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.483,
+        "lon": 121.512
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "東富",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.685,
+        "lon": 121.483
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "富里",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.199,
+        "lon": 121.294
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "光復",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.669,
+        "lon": 121.428
+      },
+      {
+        "pref": "臺東縣",
+        "name": "臺東縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "臺東縣",
+        "name": "長濱",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.316,
+        "lon": 121.451
+      },
+      {
+        "pref": "臺東縣",
+        "name": "成功",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.098,
+        "lon": 121.373
+      },
+      {
+        "pref": "臺東縣",
+        "name": "東河",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.973,
+        "lon": 121.304
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/11/17 17:46:05|@23.4,121.5",
+    "telegramId": "cwa:115000",
+    "time": "2026/11/17 17:46:05",
+    "announcedTime": "2026/11/17 17:51:46",
+    "originTime": "2026/11/17 17:46:05",
+    "hypocenter": "臺東縣政府北北東方  81.8  公里 (位於臺東縣近海)",
+    "magnitude": 4,
+    "depthKm": 33.7,
+    "maxScale": 30,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 23.41,
+    "lon": 121.52,
+    "topPoint": "長濱",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "臺東縣",
+        "scale": 30
+      },
+      {
+        "pref": "花蓮縣",
+        "scale": 20
+      },
+      {
+        "pref": "南投縣",
+        "scale": 10
+      },
+      {
+        "pref": "彰化縣",
+        "scale": 10
+      }
+    ],
+    "points": [
+      {
+        "pref": "臺東縣",
+        "name": "臺東縣",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "臺東縣",
+        "name": "長濱",
+        "scale": 30,
+        "isArea": false,
+        "lat": 23.316,
+        "lon": 121.451
+      },
+      {
+        "pref": "臺東縣",
+        "name": "成功",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.098,
+        "lon": 121.373
+      },
+      {
+        "pref": "臺東縣",
+        "name": "海端",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.149,
+        "lon": 121.206
+      },
+      {
+        "pref": "臺東縣",
+        "name": "東河",
+        "scale": 10,
+        "isArea": false,
+        "lat": 22.973,
+        "lon": 121.304
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "東富",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.685,
+        "lon": 121.483
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "石梯坪",
+        "scale": 20,
+        "isArea": false,
+        "lat": 23.483,
+        "lon": 121.512
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "萬榮",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.494,
+        "lon": 121.345
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "光復",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.669,
+        "lon": 121.428
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "富里",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.199,
+        "lon": 121.294
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "水璉",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.788,
+        "lon": 121.563
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "西林",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.812,
+        "lon": 121.442
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "鹽寮",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.904,
+        "lon": 121.602
+      },
+      {
+        "pref": "南投縣",
+        "name": "南投縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "南投縣",
+        "name": "玉山",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.487,
+        "lon": 120.959
+      },
+      {
+        "pref": "彰化縣",
+        "name": "彰化縣",
+        "scale": 10,
+        "isArea": true
+      },
+      {
+        "pref": "彰化縣",
+        "name": "彰化市",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.079,
+        "lon": 120.558
+      },
+      {
+        "pref": "彰化縣",
+        "name": "鹿港",
+        "scale": 10,
+        "isArea": false,
+        "lat": 24.055,
+        "lon": 120.43
+      },
+      {
+        "pref": "臺東縣",
+        "name": "臺東縣",
+        "scale": 30,
+        "isArea": true
+      },
+      {
+        "pref": "花蓮縣",
+        "name": "花蓮縣",
+        "scale": 20,
+        "isArea": true
+      }
+    ]
+  },
+  {
+    "kind": "quake",
+    "key": "551:2026/11/16 13:39:24|@23.0,120.1",
+    "telegramId": "cwa:115000",
+    "time": "2026/11/16 13:39:24",
+    "announcedTime": "2026/11/16 13:42:05",
+    "originTime": "2026/11/16 13:39:24",
+    "hypocenter": "臺南市政府西北西方  5.6  公里 (位於臺南市安南區)",
+    "magnitude": 3.2,
+    "depthKm": 13.1,
+    "maxScale": 20,
+    "tsunamiKind": "Unknown",
+    "tsunamiText": null,
+    "foreign": true,
+    "issueType": "Foreign",
+    "issueCorrect": "",
+    "lat": 23.01,
+    "lon": 120.13,
+    "topPoint": "臺南市",
+    "topPointIsArea": false,
+    "prefScales": [
+      {
+        "pref": "臺南市",
+        "scale": 20
+      }
+    ],
+    "points": [
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 20,
+        "isArea": true
+      },
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 20,
+        "isArea": false,
+        "lat": 22.993,
+        "lon": 120.205
+      },
+      {
+        "pref": "臺南市",
+        "name": "永康",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.038,
+        "lon": 120.237
+      },
+      {
+        "pref": "臺南市",
+        "name": "佳里",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.174,
+        "lon": 120.202
+      },
+      {
+        "pref": "臺南市",
+        "name": "新化",
+        "scale": 10,
+        "isArea": false,
+        "lat": 23.021,
+        "lon": 120.348
+      },
+      {
+        "pref": "臺南市",
+        "name": "臺南市",
+        "scale": 20,
+        "isArea": true
+      }
+    ]
+  }
+]
