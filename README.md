@@ -81,7 +81,7 @@ const cwaDrafts = await fetchCwaQuakes(process.env.CWA_API_KEY!);
 ## テスト
 
 ```sh
-python -m unittest discover -s tests   # 32件 (変換20 + 取得10 + 契約2)
+python -m unittest discover -s tests   # 35件 (変換23 + 取得10 + 契約2)
 ```
 
 ローカル開発では未インストールでも回せるよう、テストが兄弟

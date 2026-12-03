@@ -179,6 +179,9 @@ class _ForeignQuakeInput:
     lon: float | None
     tsunami_kind: str
     tsunami_text: str | None
+    # 📳 有感報告の原文 (BMKG の Dirasakan)。津波とは別物なので
+    # tsunami_text へは混ぜない (DESIGN 判断記録 1)
+    felt_text: str | None
 
 
 def _build_foreign_draft(inp: _ForeignQuakeInput, bmkg_loose: bool = False) -> QuakeDraft | None:
@@ -212,6 +215,7 @@ def _build_foreign_draft(inp: _ForeignQuakeInput, bmkg_loose: bool = False) -> Q
         # 🌊 全経路の合流点で閉じた語彙へ正規化する (判断記録 24)
         tsunami_kind=normalize_tsunami_kind(inp.tsunami_kind),
         tsunami_text=inp.tsunami_text,
+        felt_text=inp.felt_text,
         foreign=True,
         issue_type="Foreign",
         issue_correct="",
@@ -271,6 +275,7 @@ def parse_usgs_quakes(data: object) -> list[QuakeDraft]:
                 lon=lon,
                 tsunami_kind="Warning" if tsunami_flag == 1 else "None" if tsunami_flag == 0 else "Unknown",
                 tsunami_text=None,
+                felt_text=None,
             )
         )
         if draft is not None:
@@ -336,6 +341,7 @@ def parse_emsc_quakes(data: object) -> list[QuakeDraft]:
                 # 🌊 EMSC のカタログには津波の見通しが無いため Unknown とする
                 tsunami_kind="Unknown",
                 tsunami_text=None,
+                felt_text=None,
             )
         )
         if draft is not None:
@@ -406,9 +412,15 @@ def _parse_bmkg_entry(entry: object) -> QuakeDraft | None:
     lat, lon = _coord_or_null(lat, lon)
     mag_raw = num_or_null(entry.get("Magnitude"))
     potensi = entry["Potensi"] if isinstance(entry.get("Potensi"), str) else ""
-    # 🌊 有感情報 (Dirasakan) がある場合は津波コメント側に原文を残す
+    # 📳 有感情報 (Dirasakan) は揺れの体感報告であり津波の見通しでは
+    # ないため、専用の felt_text へ分ける (DESIGN 判断記録 1)。以前は
+    # Potensi が無い場合に tsunami_text へ流用しており、表示側で
+    # 「津波 (Tsunami)」の見出しに有感文が載る不具合があった
+    # (2026-12-03 の本番事象)。"-" は BMKG の「報告なし」
+    # プレースホルダのため None へ倒す
     dirasakan = entry.get("Dirasakan")
-    felt = dirasakan if isinstance(dirasakan, str) and dirasakan.strip() != "" else None
+    felt_raw = dirasakan.strip() if isinstance(dirasakan, str) else ""
+    felt = dirasakan if felt_raw != "" and felt_raw != "-" else None
     kedalaman = entry.get("Kedalaman")
     if isinstance(kedalaman, str):
         kedalaman = re.sub(r"km", "", kedalaman, count=1, flags=re.IGNORECASE)
@@ -426,7 +438,9 @@ def _parse_bmkg_entry(entry: object) -> QuakeDraft | None:
             lat=lat,
             lon=lon,
             tsunami_kind=_bmkg_tsunami_kind(potensi),
-            tsunami_text=potensi if potensi.strip() != "" else felt,
+            # 🌊 tsunami_text は Potensi (津波の可能性の原文) だけを入れる
+            tsunami_text=potensi if potensi.strip() != "" else None,
+            felt_text=felt,
         ),
         bmkg_loose=True,
     )

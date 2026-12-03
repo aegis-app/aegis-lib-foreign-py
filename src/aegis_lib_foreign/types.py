@@ -160,6 +160,11 @@ class QuakeDraft:
     pref_scales: list[QuakePrefScale] = field(default_factory=list)
     # 📳 観測点・地域の全点
     points: list[QuakePoint] = field(default_factory=list)
+    # 📳 有感報告の原文 (BMKG の Dirasakan)。津波の見通しではない
+    # ため tsunami_text とは分けて持つ (DESIGN 判断記録 1)。BMKG
+    # 経路だけが持ち、他経路では None。BMKG の "-" (報告なしの
+    # プレースホルダ) も None へ倒す
+    felt_text: str | None = None
 
     def to_dict(self) -> dict:
         """Node 版のオブジェクトと同一形状 (camelCase) の辞書。"""
@@ -176,6 +181,7 @@ class QuakeDraft:
             "maxScale": self.max_scale,
             "tsunamiKind": self.tsunami_kind,
             "tsunamiText": self.tsunami_text,
+            "feltText": self.felt_text,
             "foreign": self.foreign,
             "issueType": self.issue_type,
             "issueCorrect": self.issue_correct,

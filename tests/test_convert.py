@@ -190,6 +190,10 @@ class ParseBmkgQuakesTest(unittest.TestCase):
         self.assertEqual(drafts[0].depth_km, 10)
         self.assertEqual(drafts[0].tsunami_kind, "None")
         self.assertTrue(drafts[0].telegram_id.startswith("bmkg:"))
+        # 📌 Potensi は tsunami_text へ、Dirasakan の "-" (報告なしの
+        # プレースホルダ) は felt_text に残さない
+        self.assertEqual(drafts[0].tsunami_text, BASE_BMKG_ENTRY["Potensi"])
+        self.assertIsNone(drafts[0].felt_text)
 
     def test_単一オブジェクトも変換でき_津波可能性ありが_warningになる(self):
         entry = {**BASE_BMKG_ENTRY, "Potensi": "Berpotensi TSUNAMI untuk diteruskan"}
@@ -197,6 +201,37 @@ class ParseBmkgQuakesTest(unittest.TestCase):
         self.assertEqual(len(drafts), 1)
         self.assertEqual(drafts[0].tsunami_kind, "Warning")
         self.assertEqual(drafts[0].tsunami_text, entry["Potensi"])
+
+    def test_potensiと_dirasakanが両方あれば分かれる(self):
+        entry = {
+            **BASE_BMKG_ENTRY,
+            "Potensi": "Berpotensi TSUNAMI untuk diteruskan",
+            "Dirasakan": "II-III di Sulawesi Tengah",
+        }
+        drafts = parse_bmkg_quakes({"Infogempa": {"gempa": [entry]}})
+        self.assertEqual(len(drafts), 1)
+        self.assertEqual(drafts[0].tsunami_text, entry["Potensi"])
+        self.assertEqual(drafts[0].felt_text, entry["Dirasakan"])
+
+    def test_dirasakanだけのエントリは_tsunami_textが_noneになる(self):
+        # 📌 2026-12-03 の本番事象の再現 (Node 版テストと同じ原文)
+        entry = {
+            **BASE_BMKG_ENTRY,
+            "Potensi": "",
+            "Dirasakan": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
+        }
+        drafts = parse_bmkg_quakes({"Infogempa": {"gempa": [entry]}})
+        self.assertEqual(len(drafts), 1)
+        self.assertIsNone(drafts[0].tsunami_text)
+        self.assertEqual(drafts[0].felt_text, entry["Dirasakan"])
+        self.assertEqual(drafts[0].tsunami_kind, "Unknown")
+
+    def test_potensiだけのエントリは_felt_textが_noneになる(self):
+        entry = {k: v for k, v in BASE_BMKG_ENTRY.items() if k != "Dirasakan"}
+        drafts = parse_bmkg_quakes({"Infogempa": {"gempa": [entry]}})
+        self.assertEqual(len(drafts), 1)
+        self.assertEqual(drafts[0].tsunami_text, BASE_BMKG_ENTRY["Potensi"])
+        self.assertIsNone(drafts[0].felt_text)
 
     def test_インドネシアの下限未満の_m46は落とす(self):
         aceh = {
