@@ -3,7 +3,7 @@
 国外地震 (USGS / EMSC / BMKG / CWA) の取り込みライブラリの
 Python 版。Node 版 `aegis-lib-foreign` の移植で、外部の開発者
 が自分のプログラムへ解析処理を組み込めるよう、両言語で同じ
-挙動を提供する (二言語方針は `../SPLIT-PLAN.md` 参照)。
+挙動を提供する (二言語方針は `https://github.com/aegis-app/aegis-lib-core/blob/main/SPLIT-PLAN.md` 参照)。
 
 日本に影響しうる地域 (千島列島・カムチャツカ・サハリン沖、
 台湾、フィリピン、インドネシア) の地震を、各機関の公開データ
